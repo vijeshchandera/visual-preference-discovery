@@ -1,0 +1,6 @@
+# Only for building the catalogue and its embeddings (pipeline/)
+-r requirements.txt
+onnxruntime
+pillow
+tokenizers>=1.0
+scikit-learn

@@ -1,0 +1,4 @@
+# The API and the experiments
+numpy
+fastapi
+uvicorn[standard]

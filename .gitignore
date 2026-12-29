@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+models/
+data/images/
+data/met_cache/
+data/events.jsonl
+*.log
+web/node_modules/
+web/.next/

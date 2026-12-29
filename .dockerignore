@@ -1,0 +1,6 @@
+.venv
+web
+models
+data/images
+data/met_cache
+*.log
