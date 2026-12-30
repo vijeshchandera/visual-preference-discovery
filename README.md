@@ -163,7 +163,7 @@ for every engine. The whole catalogue is scored by brute force; at 3,590 pieces 
 - **The people are simulated.** The numbers compare engines under stated assumptions; they do not show that real
   designers' tastes are learned. That needs real sessions, and the demo logs every answer to `data/events.jsonl`
   (what was shown, what was chosen, how long it took) so that it can be measured.
-- **The catalogue is museum pieces**, mostly before 1900, photographed on plain backdrops. Scour's catalogue is
+- **The catalogue is museum pieces**, mostly before 1900, photographed on plain backdrops. A commercial catalogue is
   contemporary and photographed many ways; background removal or cropping to the object would matter more there.
 - **Settings were tuned on simulated people** (a different set from those in the tables: `experiments/tune.py`).
 - **Museum records are loosely typed.** A title filter removes table knives, panels and bed jackets; some oddities
