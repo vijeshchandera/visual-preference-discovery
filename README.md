@@ -1,5 +1,7 @@
 # Taste: learning a furniture aesthetic from reactions to pictures
 
+**[Try the live demo](https://visual-preference-discovery.vercel.app)** · **[Watch the walkthrough](https://youtu.be/tXpV9NqSQRw)**
+
 A working prototype. A person reacts to pictures of furniture and objects (pick from a grid, choose between two, yes or
 no to one) and the system builds a picture of what they like, with no style labels and no questionnaire. It then
 chooses pieces for them and shows its reading of their taste so they can check and correct it.
@@ -18,6 +20,8 @@ scripts/dev.sh                 # API on :8000, web on :3000 (first time: cd web 
 
 `data/` holds the catalogue, the thumbnails and the saved embeddings, so nothing has to be downloaded or embedded to
 run the demo. To rebuild them from nothing, see "Rebuilding the catalogue" at the end.
+
+To run the tests: `pip install -r requirements-dev.txt && python -m pytest`.
 
 ## What a visit looks like
 
@@ -146,8 +150,8 @@ for every engine. The whole catalogue is scored by brute force; at 3,590 pieces 
 
 ## What I rejected, and why
 
-- **Style categories or a tag vocabulary.** The brief rules them out, and the words on the profile page show why
-  they are a poor foundation: they are roughly right, never precise.
+- **Style categories or a tag vocabulary.** The words on the profile page show why they are a poor foundation: they
+  are roughly right, never precise.
 - **A vector database.** 3,590 × 128 floats is 2 MB; a matrix product scores every piece in under a millisecond.
   pgvector becomes the right answer in the hundreds of thousands, and the engines only need `scores()` to be replaced
   by a nearest-neighbour query to use it.
@@ -217,3 +221,7 @@ Vercel with `API_URL` set to the API's address.
 Images and records are from the open-access programmes of The Metropolitan Museum of Art, The Cleveland Museum of
 Art, and Cooper Hewitt, Smithsonian Design Museum (Smithsonian Open Access). All are CC0. Each picture in the demo
 links to the museum's own record.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The museum images and records are CC0, as above.
