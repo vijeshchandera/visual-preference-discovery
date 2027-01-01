@@ -1,0 +1,4 @@
+# Running the tests
+-r requirements.txt
+pytest
+httpx2
